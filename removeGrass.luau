@@ -1,0 +1,1 @@
+sethiddenproperty(game.Workspace.Terrain, 'Decoration', false)
